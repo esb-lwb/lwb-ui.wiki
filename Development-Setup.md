@@ -25,3 +25,15 @@ Fire up the compilation with a self-compiling loop:
 ```
 lein run -m build/dev
 ```
+
+# Code Structure
+The ClojureScript code lives inside of the `src/cljs` directory. All plugin related stuff lives inside of the plugin directory: 
+```sh
+plugin/
+├── keymaps/ #keyboard shortcuts
+├── lib/ #compiled js code
+├── lwb-proj/ #Leiningen project with the lwb.jar
+├── menus/ #menu entries
+├── package.json #package configuration
+└── styles/ #LESS files
+```
