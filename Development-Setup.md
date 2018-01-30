@@ -1,7 +1,7 @@
 Setting up a development environment requires a few steps. First of all you need a working Atom :wink:.
 
 The lwb-ui consist of 2 repositories, the main clojure code (this one) and the [Atom plugin](https://github.com/esb-lwb/lwb-ui-bin). The Atom plugin is a [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules) inside the `plugin/` directory.
-Once you cloned this repostiroy you need to initialize the submodule:
+Once you cloned this repository you need to initialize the submodule:
 ```sh
 git submodule init
 git submodule update
