@@ -37,3 +37,7 @@ plugin/
 ├── package.json #package configuration
 └── styles/ #LESS files
 ```
+
+# Tricks
+- Read the [Atom Flight Manual](http://flight-manual.atom.io/hacking-atom/).
+- Using  `cmd+shift+i` inside atom fires up the chrome developer console.
