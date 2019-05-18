@@ -21,9 +21,8 @@ apm install
 apm link
 ```
 By now the lwb-ui is available in atom, uses the latest updates from the *master* branch and you are ready to start hacking.
-Fire up the compilation with a self-compiling loop:
 ```
-lein run -m build/dev
+npx shadow-cljs watch lwb-ui
 ```
 
 # Code Structure

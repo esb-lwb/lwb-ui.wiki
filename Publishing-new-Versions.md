@@ -1,6 +1,6 @@
 First build a release using:
 ```
-lein run -m build/release
+npx shadow-cljs release lwb-ui
 ```
 
 Get into the `plugin/` directory and commit your changes.
