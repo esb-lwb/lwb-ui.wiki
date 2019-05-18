@@ -29,7 +29,7 @@ npm install shadow-cljs
 
 By now the lwb-ui is available in atom, uses the latest updates from the *master* branch and you are ready to start hacking.
 ```
-npx shadow-cljs watch lwb-ui
+npx slein run -m build/releasehadow-cljs watch lwb-ui
 ```
 
 # Code Structure
