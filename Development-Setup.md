@@ -20,6 +20,13 @@ cd plugin
 apm install
 apm link
 ```
+
+You need shadow-cljs:
+````
+npm init -y
+npm install shadow-cljs
+````
+
 By now the lwb-ui is available in atom, uses the latest updates from the *master* branch and you are ready to start hacking.
 ```
 npx shadow-cljs watch lwb-ui
